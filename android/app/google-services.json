@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "186074038348",
+    "project_id": "uraendi07",
+    "storage_bucket": "uraendi07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186074038348:android:be4afb08d08c76a5d274e9",
+        "android_client_info": {
+          "package_name": "com.example.caffe_order_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcl7LzKd_7XG2adzW9KggR6wkA464RNns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
